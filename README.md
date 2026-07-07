@@ -53,5 +53,4 @@ pointed at the Homebrew-installed `.dylib` + headers (paths confirmed via
 `brew --prefix glfw` on your actual machine), and ImGui becomes a
 `cc_library` over an `http_archive` of the same GitHub tag pinned above,
 instead of relying on the Bazel-unaware CMake `find_package`/
-`FetchContent` flow. Happy to write that BUILD file once we've confirmed
-the exact `brew --prefix glfw` path and CMake build succeed for you.
+`FetchContent` flow. 
